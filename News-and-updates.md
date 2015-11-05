@@ -44,7 +44,7 @@ Posted on July 9, 2015, 2:24 User mega mozg [Updated July 9, 2015, 2:24]
 
 The ability to output sine and cosinefor is added for TLE5010 / TLE5011 (sensor type "S / C-TLE5010 / 5011") Additional field to set up channel 1 or channel 2 is added.
 This makes it possible to use one sensor to receive input as two axes, according to the same scheme as in the Logitech G940, Thrustmaster Warthog / T16000, Saitek X55 / Rhino 
-![example](http://imgur.com/gallery/lOg57JC)
+![example](http://imgur.com/1fwpORc)
 
 
 ## Update MMJOY2 [v20150706]
