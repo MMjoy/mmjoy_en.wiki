@@ -2,13 +2,13 @@
 
 ## MMJOY2 [v20150928update1]
 Posted on Sep 27. 2015 22:49 User mega mozg [updated Sep 28. 2015 3:17]
-MMJOY2 [v20150928]
+### MMJOY2 [v20150928]
 Fixed hang-ups after rebooting the OS.
 Added Croatian translation (Hrvatski).
 Now you can activate debounce mode for simple buttons (select one of the timers, and select the desired delay interval).
 Added the ability to output to the 7-segment 8 character LED screens MAX7219 up to 32 characters.
 
-## MMJOY2 [v20150928update1]
+### MMJOY2 [v20150928update1]
 added a small module "Calibration assistant"
 
 ## MMJOY2 [v20150727 Firmware update]
