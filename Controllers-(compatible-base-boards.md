@@ -1,23 +1,25 @@
-Today, supported by the company's chips ATMEL at90usb646, at90usb1286, atmega32u4 (at junction 5 volt power supply and 16 MHz quartz).
-These chips have hardware USB, for the casting and the firmware update does not require anything extra just connect the controller board to the computer.
-The boards can be how to make your own and use the basic modules based on these chips:
+The supported chips are made by ATMEL:
+at90usb646
+at90usb1286
+atmega32u4 (at 5 volt power supply and 16 MHz quartz).
 
-![text](test1)
+These chips have hardware USB support for the updating their firmware. All you need is to flash the board and connect it to your PC.
+Althoug you can solder the board for the chips yourself, it is more cost-effective to use existing boards based on these chips:
 
-Sparkfun "ProMicro" (atmega32u4, only 18 feet, 9 of them are available for the axes of the internal ADC "directly")
+![Sparkfun "ProMicro"](http://i.imgur.com/Qz479fI.png)
+Sparkfun "ProMicro" (atmega32u4, 18 pins available, 9 of them are available for the axes of the internal ADC directly)
 
+![Arduino "Leonardo"](http://i.imgur.com/kbcG5Rf.png)
+Arduino "Leonardo" (atmega32u4, 20 pins total, 12 of them are available for the axes of the internal ADC directly)
 
-Arduino "Leonardo" (atmega32u4, only 20 feet, 12 of them are available for the axes of the internal ADC "directly")
+![Arduino "Micro"](http://i.imgur.com/OYFd0zD.png)
+Arduino "Micro" (atmega32u4, 24 pin total, 12 of them are available for the axes of the internal ADC directly)
 
+![PJRC "Teensy 2.0"](http://i.imgur.com/Pq3GYEi.png)
+PJRC "Teensy 2.0" (atmega32u4, 25 pin total, 12 of them are available for the axes of the internal ADC directly)
 
-Arduino "Micro" (atmega32u4, only 24 feet, 12 of them are available for the axes of the internal ADC "directly")
-
-
-PJRC "Teensy 2.0" (atmega32u4, only 25 feet, 12 of them are available for the axes of the internal ADC "directly")
-
-
-PJRC "Teensy ++ 2.0" (at90usb1286, only 46 feet, 8 of them are available for the axes of the internal ADC "directly")
+![PJRC "Teensy ++ 2.0"](http://i.imgur.com/aAc3gCu.png)
+PJRC "Teensy ++ 2.0" (at90usb1286, 46 pin total, 8 of them are available for the axes of the internal ADC directly)
 
 What is the difference between the controllers?
-No qualitative difference, all the functions of the joystick work the same on all boards and chips.
-Any quantitative difference is how the legs of the chip available for use on a particular circuit board, the greater the more legs can be connected directly to the buttons and axes.
+All the functions of the joystick work the same on all boards and chips. The only difference is in quantity of abailable pins on a particular circuit board, the greater it is, the more legs can be connected directly to the buttons and axes.
