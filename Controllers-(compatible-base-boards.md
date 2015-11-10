@@ -2,6 +2,7 @@ Today, supported by the company's chips ATMEL at90usb646, at90usb1286, atmega32u
 These chips have hardware USB, for the casting and the firmware update does not require anything extra just connect the controller board to the computer.
 The boards can be how to make your own and use the basic modules based on these chips:
 
+![text](test1)
 
 Sparkfun "ProMicro" (atmega32u4, only 18 feet, 9 of them are available for the axes of the internal ADC "directly")
 
