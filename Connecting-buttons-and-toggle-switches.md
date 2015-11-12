@@ -1,0 +1,5 @@
+MMJoy2 supports connectivity matrix of buttons as in the progenitors MJoy8 Mjoy16. as it was for example can be found here
+The difference is that before the matrix is ​​strictly fixed (eg 28 buttons 4 * 7 Mjoy8 Mercury in 2011) and now it is chosen by the user.
+Let's start with the most simple: one button.
+any key has at least two contacts, and so on the part of the controller will need two legs. Any service not available (service is Reset / GND / VCC / AREF) legs can be assigned for use with the buttons. clock button has four pins but they are mutually short-circuited.
+For example: Connect one button to the legs of the D3 and D2. Since it is a matrix of buttons there is mandatory use of a diode (rectifying any) for each button. Matrix always contains rows and columns, even if the number of one and the same column one. D3 column. D2 series. always "a risk to the diode series" is easy to remember.
