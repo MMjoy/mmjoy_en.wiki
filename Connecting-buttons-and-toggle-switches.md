@@ -1,5 +1,24 @@
-MMJoy2 supports connectivity matrix of buttons as in the progenitors MJoy8 Mjoy16. as it was for example can be found here
-The difference is that before the matrix is ​​strictly fixed (eg 28 buttons 4 * 7 Mjoy8 Mercury in 2011) and now it is chosen by the user.
-Let's start with the most simple: one button.
-any key has at least two contacts, and so on the part of the controller will need two legs. Any service not available (service is Reset / GND / VCC / AREF) legs can be assigned for use with the buttons. clock button has four pins but they are mutually short-circuited.
-For example: Connect one button to the legs of the D3 and D2. Since it is a matrix of buttons there is mandatory use of a diode (rectifying any) for each button. Matrix always contains rows and columns, even if the number of one and the same column one. D3 column. D2 series. always "a risk to the diode series" is easy to remember.
+For the purpose of this document, a button is an OFF-ON switch without position fixation; it sends signal only while you activate and hold it. A  switch is an OFF-ON (or ON-OFF-ON and so forth) switch that is fixated, sending continuous signal.
+
+##Single button connection
+Buttons and switches have at least 2 contacts and thus require 2 pins. They will send the signal by connecting them. Any board pin, except for the service ones (Reset/GND/VCC/AREF), can be used for a button
+
+The connection of button to your board is fairly simple:
+
+[one button connection pic]
+
+
+##Button matrix
+To increase the number of buttons that can be connected to MMjoy, you can use button matrix, as in MMjoy predecessors MJoy8 and MJoy16:
+
+[button matrix pic]
+
+Each button in matrix has its own ROW:COLUMN address. To avoid [NEGATIVE EFFECT] you have to use diodes (eg 1N4148) after each button. You have to place it so that the line on the diode is aligned towards its row.
+
+MMJoy supports matrix of different sizes up to 8 by 8 buttons (e.g. 1 by 8 will work). Matrix size is chosen in Configurator.
+
+
+##Connecting switches
+
+##Buttons and switches variations
+Some buttons may have more than two pins. Three pin buttons one central pin and two position indicators (one for on, one for off). 4-pin buttons have their pins connected in pairs.
