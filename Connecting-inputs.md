@@ -25,4 +25,4 @@ MMJoy2 supports matrix of different sizes up to 8 by 8 buttons (e.g. 1 by 8 will
  
 
 ##Buttons and switches variations
-Some buttons may have more than two pins. Three pin buttons one central pin and two position indicators (one for on, one for off). 4-pin buttons have their pins connected in pairs.
+Some buttons may have more than two pins. Three pin buttons one central pin and two position indicators (one for on, one for off). 4-pin buttons have their pins connected in pairs (effectively, two buttons actuated by one press simultaneously).
