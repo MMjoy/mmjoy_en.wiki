@@ -52,6 +52,8 @@ If everything was done correctly and on time, a console window will be displayed
 
 Upon successful completion,  a new device "MMJOY2", or "HID-compliant vendor-defined device" will be displayed in device manager under HID devices, Windows will install the driver again and may ask for a reboot.
 
+![HID setup](https://github.com/MMjoy/mmjoy_en/blob/master/img/firmware/09%20-%20stwzIYH.png?raw=true)
+
 Congratulations!
 
 #Known issues
