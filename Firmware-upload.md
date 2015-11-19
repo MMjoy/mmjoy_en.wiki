@@ -35,7 +35,7 @@ Don't worry - for the first time you may NOT see the new device. Wait for a minu
 Do this several times to get used to the timing before you perform the actual update
 
 ##Performing the update
-For Arduino Leonardo:
+For Arduino Leonardo:<br>
 1) Open the JoySetup.exe program, go to the "Firmware" tab <br>
 2) Select the firmware file according to your chip. For me it was "Firmware_lufa_[MMJOY2.ATMEGA32U4].hex" (it will be in the folder where you unzipped the file). <br>
 3) Select the chip of your board - on Arduino Leonardo its "atmega32u4" <br>
