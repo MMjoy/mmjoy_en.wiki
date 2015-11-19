@@ -36,12 +36,12 @@ Do this several times to get used to the timing before you perform the actual up
 
 ##Performing the update
 For Arduino Leonardo:
-1) Open the JoySetup.exe program, go to the "Firmware" tab
-2) Select the firmware file according to your chip. For me it was "Firmware_lufa_[MMJOY2.ATMEGA32U4].hex" (it will be in the folder where you unzipped the file). 
-3) Select the chip of your board - on Arduino Leonardo its "atmega32u4"
-4) Choose loader type according to your board, in my case - "Arduino" 
-5) Enter the number COMYY in com port section - the one that is assigned in service mode. The prefix "COM" is obligatory, and it must be in Latin!
-6) When all fields are filled in, switch your board to service mode.
+1) Open the JoySetup.exe program, go to the "Firmware" tab <br>
+2) Select the firmware file according to your chip. For me it was "Firmware_lufa_[MMJOY2.ATMEGA32U4].hex" (it will be in the folder where you unzipped the file). <br>
+3) Select the chip of your board - on Arduino Leonardo its "atmega32u4" <br>
+4) Choose loader type according to your board, in my case - "Arduino" <br>
+5) Enter the number COMYY in com port section - the one that is assigned in service mode. The prefix "COM" is obligatory, and it must be in Latin!<br>
+6) When all fields are filled in, switch your board to service mode.<br>
 
 The device "Arduino Leonardo" will disappear from the list and if the COM port has been correctly specified the _field will be green_. 
 
