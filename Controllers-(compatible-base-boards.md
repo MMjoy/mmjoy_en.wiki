@@ -9,7 +9,7 @@ Althoug you can solder the board for the chips yourself, it is more cost-effecti
 ![Sparkfun "ProMicro"](http://i.imgur.com/Qz479fI.png)
 Sparkfun "ProMicro" (atmega32u4, 18 pins available, 9 of them are available for the axes of the internal ADC directly)
 
-![Arduino "Leonardo"](http://i.imgur.com/kbcG5Rf.png)
+![Arduino "Leonardo"](https://github.com/MMjoy/mmjoy_en/blob/master/img/Board%20pinouts/Pins_Arduino%5Bleonardo%5D.png?raw=true)
 Arduino "Leonardo" (atmega32u4, 20 pins total, 12 of them are available for the axes of the internal ADC directly)
 
 ![Arduino "Micro"](http://i.imgur.com/OYFd0zD.png)
