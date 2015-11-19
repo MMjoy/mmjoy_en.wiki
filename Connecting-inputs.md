@@ -1,6 +1,16 @@
 ![Connection examples](https://github.com/MMjoy/mmjoy_en/blob/master/img/full-37484-85623-pins_common.png?raw=true)
-##Connecting axis
-Connection of ais is fairly straightforward: two pins of potentiometer/sensor are connected to power and ground, and center pin goes to Axis pin on the board (see [board pinouts](https://github.com/MMjoy/mmjoy_en/wiki/Controllers-(compatible-base-boards)))
+
+#Connecting axis
+Connection of axis is fairly straightforward: two pins of potentiometer/sensor are connected to power and ground, and center pin goes to Axis pin on the board (see [board pinouts](https://github.com/MMjoy/mmjoy_en/wiki/Controllers-(compatible-base-boards)))
+
+For the purpose of this document, a button is an OFF-ON switch without position fixation; it sends signal only while you activate and hold it. A  switch is an OFF-ON (or ON-OFF-ON and so forth) switch that is fixated, sending continuous signal.
+
+#Connecting buttons
+##Single button connection
+Buttons and switches have at least 2 contacts and thus require 2 pins. They will send the signal by connecting them. Any board pin, except for the service ones (Reset/GND/VCC/AREF), can be used for a button
+
+The connection of button to your board is fairly simple:
+![One button connection](https://github.com/MMjoy/mmjoy_en/blob/master/img/Buttons%20and%20axis/Button_02.png?raw=true)
 
 ##Button matrix
 To increase the number of buttons that can be connected to MMjoy, you can use button matrix, as in MMjoy predecessors MJoy8 and MJoy16:
