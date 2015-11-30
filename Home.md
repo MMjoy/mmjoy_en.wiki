@@ -5,11 +5,7 @@
 MMJoy is a DIY electronics project for creation or modification of game controllers.
 The project consists of a controller (main board with a microchip), a firmware (microprogramm for the chip) and a configurator program (to setup controller parameters)
 
-![mmjoy interface overview](http://i.imgur.com/592jWED.png)
-
-![mmjoy interface overiew](http://i.imgur.com/X6HOGsJ.png)
-
-![mmjoy interface overview](http://i.imgur.com/iGA3SDE.png)
+![mmjoy interface overview](https://github.com/MMjoy/mmjoy_en/blob/master/img/firmware/04%20-%200C0Sjya.png?raw=true)
 Example of configarator program
 
 ## What MMJoy can do?
