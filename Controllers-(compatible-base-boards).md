@@ -21,5 +21,13 @@ PJRC "Teensy 2.0" (atmega32u4, 25 pin total, 12 of them are available for the ax
 ![PJRC "Teensy ++ 2.0"](https://github.com/MMjoy/mmjoy_en/blob/master/img/Board%20pinouts/Pins_PJRC%5BTeensy_pp_2.0%5D.png?raw=true)
 PJRC "Teensy ++ 2.0" (at90usb1286, 46 pin total, 8 of them are available for the axes of the internal ADC directly)
 
+"B6" for TLE5010-GEN - this pin are shared for all TLE5010/5011 sensors.
+"B3" for SPI-MISO - this pin are shared for all "SPI" sensors (TLE5010/5011/kma200/mcp3201-3208).
+"B1" for SPI-SCK - this pin are shared for all "SPI" sensors (TLE5010/5011/kma200/mcp3201-3208).
+"SPI-CS" - you can connect as you like, and where you connect CS-pin need to setup at configurator. this pin are individual to sensor. (F4 & F5 - just a sample).
+also additional data line "SPI-MOSI" shared for "SPI" sensors mcp3202-3208.
+(http://simhq.com/forum/ubbthreads.php/topics/3903870/32)
+
+
 What is the difference between the controllers?
 All the functions of the joystick work the same on all boards and chips. The only difference is in quantity of abailable pins on a particular circuit board, the greater it is, the more legs can be connected directly to the buttons and axes.
