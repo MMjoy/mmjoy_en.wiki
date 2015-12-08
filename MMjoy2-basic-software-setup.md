@@ -2,7 +2,10 @@ Let the board know what kind of input to expect, you will have to setup the soft
 
 ## Define input pins
 On the [compatible boards page](https://github.com/MMjoy/mmjoy_en/wiki/Controllers-(compatible-base-boards)) you can see that each pin has an address assigned to it in square brackets (D0, F0 etc). For each of you inputs you will have to set the appropriate pin.
+#Axis options
+tbd
 
+#Button options
 ## Modes
 For different type of inputs you can employ diffent modes: <br>
 **Switch mode** means the virtual button will be pressed when 1) the button is pressed and 2) the button is released. <br>
