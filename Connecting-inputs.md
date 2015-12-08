@@ -1,9 +1,12 @@
+[A button or a switch](https://en.wikipedia.org/wiki/Switch) sends the signal by creating a link between two pins, letting the power flow through it.
+An [encoder](https://en.wikipedia.org/wiki/Rotary_encoder) is a rotary switch that returns discrete values to the board.
+An axis input can be received from either a [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) or digital sensor.
+
 ![Connection examples](https://github.com/MMjoy/mmjoy_en/blob/master/img/full-37484-85623-pins_common.png?raw=true)
 
 #Connecting axis
 Connection of axis is fairly straightforward: two pins of potentiometer/sensor are connected to power and ground, and center pin goes to Axis pin on the board (see [board pinouts](https://github.com/MMjoy/mmjoy_en/wiki/Controllers-(compatible-base-boards)))
 
-For the purpose of this document, a button is an OFF-ON switch without position fixation; it sends signal only while you activate and hold it. A  switch is an OFF-ON (or ON-OFF-ON and so forth) switch that is fixated, sending continuous signal.
 
 #Connecting buttons
 ##Single button connection
@@ -21,8 +24,6 @@ Each button in matrix has its own ROW:COLUMN address. To avoid ghost button pres
 
 MMJoy2 supports matrix of different sizes up to 8 by 8 buttons (e.g. 1 by 8 will work). Matrix size is chosen in JoySetup.exe configuration program.
 
-##Connecting switches
- 
 
 ##Buttons and switches variations
 Some buttons may have more than two pins. Three pin buttons one central pin and two position indicators (one for on, one for off). 4-pin buttons have their pins connected in pairs (effectively, two buttons actuated by one press simultaneously).
