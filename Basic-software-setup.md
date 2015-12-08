@@ -1,8 +1,7 @@
-Switch mode means the button will be pressed EACH TIME switch position has changed
+For different type of inputs you can employ diffent modes:
+**Switch mode** means the virtual button will be pressed when 1) the button is pressed and 2) the button is released. 
+**Switch on mode**  activates virtual button only when the real button is pressed
+**Switch off mode**, on the contrary, activates virtual button only when the real button is released
+**Soft tumbler mode** will act as software button fixation: when you pressed the button for the first time the virtual button will be activated, when you press it the second time - virtual button is deactivated.
+**Encoder mode**
 
-[13.11.2015 10:16:15] mega_mozg_13: РЕЖИМ = тумблер переключается - моргнет один раз только когда идет смена состояния
-[13.11.2015 10:16:25] mega_mozg_13: //СВИТЧ-ОН РЕЖИМ = тумблер включается
-[13.11.2015 10:16:31] mega_mozg_13: СВИТЧ-ОФФ РЕЖИМ = тумблер выключается
-[13.11.2015 10:16:49] mega_mozg_13: можно назначить включение выключение одного тубмлера на разные кнопки
-[13.11.2015 10:17:05] mega_mozg_13: //ЕНКОДЕР, таймер для интервала задержки - ту тпонятно
-[13.11.2015 10:17:40] mega_mozg_13: /СОФТ-ТУМБЛЕР РЕЖИМ = если кнопки отжаты - тут наоборт от кнопки имитериется тумблер, жмякнул кнопку - тумблер включился, жмякнул снова - выключился.
