@@ -22,7 +22,9 @@ To increase the number of buttons that can be connected to MMjoy, you can use bu
 
 Each button in matrix has its own ROW:COLUMN address. To avoid ghost button presses you have to use diodes (e.g. 1N4148) after each button. You have to place it so that the line on the diode is aligned closer to buttons row wire.
 
-MMJoy2 supports matrix of different sizes up to 8 by 8 buttons (e.g. 1 by 8 will work). Matrix size is chosen in JoySetup.exe configuration program.
+MMJoy2 supports matrix of different sizes up to 10 by 10 buttons (e.g. 1 by 10 will work). Matrix size is chosen in JoySetup.exe configuration program.
+
+You can read more on button matrices here: http://pcbheaven.com/wikipages/How_Key_Matrices_Works/
 
 
 ##Buttons and switches variations
