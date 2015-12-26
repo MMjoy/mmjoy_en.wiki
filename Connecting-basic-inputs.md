@@ -1,7 +1,10 @@
-[A button or a switch](https://en.wikipedia.org/wiki/Switch) sends the signal by creating a link between two pins, letting the power flow through it.
-An [encoder](https://en.wikipedia.org/wiki/Rotary_encoder) is a rotary switch that returns discrete values to the board.
-An axis input can be received from either a [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) or digital sensor.
+[A button or a switch](https://en.wikipedia.org/wiki/Switch) sends the signal by creating a link between two pins, letting the force flow through it. (Some buttons may have more than two pins. Three pin buttons one central pin and two position indicators (one for on, one for off). 4-pin buttons have their pins connected in pairs (effectively, two buttons actuated by one press simultaneously).
 
+An [encoder](https://en.wikipedia.org/wiki/Rotary_encoder) is a rotary switch that returns discrete values to the board.
+
+An axis input  is a continuous signal that can be received from either an analogue [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) or digital sensor (like [Hall sensor](https://en.wikipedia.org/wiki/Hall_effect_sensor)).
+
+Here is the schematics of connection different inputs to arduino with MMjoy on board:
 ![Connection examples](https://github.com/MMjoy/mmjoy_en/blob/master/img/full-37484-85623-pins_common.png?raw=true)
 
 #Connecting axis
@@ -16,7 +19,7 @@ The connection of button to your board is fairly simple:
 ![One button connection](https://github.com/MMjoy/mmjoy_en/blob/master/img/Buttons%20and%20axis/Button_02.png?raw=true)
 
 ##Button matrix
-To increase the number of buttons that can be connected to MMjoy, you can use button matrix, as in MMjoy predecessors MJoy8 and MJoy16:
+To increase the number of buttons that can be connected to MMjoy, you can use a [button matrix](http://pcbheaven.com/wikipages/How_Key_Matrices_Works/), as in MMjoy predecessors MJoy8 and MJoy16:
 
 ![connection example](https://github.com/MMjoy/mmjoy_en/blob/master/img/full-37484-85093-pins_commonsamples.png?raw=true)
 
@@ -24,8 +27,9 @@ Each button in matrix has its own ROW:COLUMN address. To avoid ghost button pres
 
 MMJoy2 supports matrix of different sizes up to 10 by 10 buttons (e.g. 1 by 10 will work). Matrix size is chosen in JoySetup.exe configuration program.
 
-You can read more on button matrices here: http://pcbheaven.com/wikipages/How_Key_Matrices_Works/
+You can read more on button matrices here: 
 
+##Shift registers
+[A shift register](https://learn.sparkfun.com/tutorials/shift-registers) is another way to connect a huge amount of buttons to limited inputs. It reads the inputs of the buttons connected to it and feeds this information into the Arduino in form of a byte array. For example, one 74HC165 shift register supports up to 8 buttons connected to a single pin on your base board. What is even cooler, shift registers can form a chain.
 
-##Buttons and switches variations
-Some buttons may have more than two pins. Three pin buttons one central pin and two position indicators (one for on, one for off). 4-pin buttons have their pins connected in pairs (effectively, two buttons actuated by one press simultaneously).
+Connection of a shift register to the board depends on its type. MMjoy2 software supports 74HC165 and 4021 shift registers.
