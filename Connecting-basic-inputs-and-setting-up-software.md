@@ -157,5 +157,6 @@ Consider using an encoder for example. You can spin the handle really fast, and 
 The other case it may be useful for is a bad shimmering button - when holding it will give you multiple unwanted virtual button presses. This may be avoided by employing timers.
 
 ###Advanced functions: Axis to buttons, Hats and Encoders
-![Superfunctions](https://github.com/MMjoy/mmjoy_en/blob/master/img/Software%20setup%20screenshots/Axis%20to%20buttons%20and%20hats.PNG)
+![Superfunctions](https://github.com/MMjoy/mmjoy_en/blob/master/img/Software%20setup%20screenshots/Axis%20to%20buttons%20and%20hats.PNG)  
+
 These menus will allow you to enable functions like axis increments (e.g. from 100% to 0% in one click), and recognition of your buttons as hats or encoders
