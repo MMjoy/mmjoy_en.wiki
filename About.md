@@ -8,7 +8,7 @@ Example of configarator program
 
 # What can MMJoy  do?
 
-MMJoy supports up to 10 axis and up to 100 buttons. It can be configured to suit individual needs to contain only necessary controls (only buttons or only axis or both)
+MMJoy supports up to 10 axis and up to 96 buttons. It can be configured to suit individual needs to contain only necessary controls (only buttons or only axis or both)
 
 # Core contributors
 
