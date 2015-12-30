@@ -1,5 +1,5 @@
 **Navigation**:<br>
-1. [About](https://github.com/MMjoy/mmjoy_en/wiki/About)<br>
+1. [About](https://github.com/MMjoy/mmjoy_en/wiki)<br>
 2. [Compatible base boards](https://github.com/MMjoy/mmjoy_en/wiki/Controllers-(compatible-base-boards))<br>
 3. [Upload firmware](https://github.com/MMjoy/mmjoy_en/wiki/Firmware-upload)<br>
 4. [Connecting inputs](https://github.com/MMjoy/mmjoy_en/wiki/Connecting-basic-inputs-and-setting-up-software)<br>
