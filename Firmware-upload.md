@@ -1,5 +1,5 @@
 #Driver installation
-1) Download the firmware archive and unzip it
+1) Download the [firmware archive](https://github.com/MMjoy/mmjoy_en/tree/master/firmware%20and%20software%20release) and unzip it.
 You must not use spaces and any symbols other than English in the folder path.
 Use something as simple as C:\mmjoy2[v20150626]:
 
