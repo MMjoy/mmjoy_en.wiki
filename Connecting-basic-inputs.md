@@ -31,5 +31,6 @@ You can read more on button matrices here:
 
 ##Shift registers
 [A shift register](https://learn.sparkfun.com/tutorials/shift-registers) is another way to connect a huge amount of buttons to limited inputs. It reads the inputs of the buttons connected to it and feeds this information into the Arduino in form of a byte array. For example, one 74HC165 shift register supports up to 8 buttons connected to a single pin on your base board. What is even cooler, shift registers can form a chain.
-
+![Shift register1](https://github.com/MMjoy/mmjoy_en/blob/master/img/pimgpsh_fullsize_distr.jpg)
+![Shift register 2](https://github.com/MMjoy/mmjoy_en/blob/master/img/IMG_1007.jpg)
 Connection of a shift register to the board depends on its type. MMjoy2 software supports 74HC165 and 4021 shift registers.
