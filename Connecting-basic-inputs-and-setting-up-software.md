@@ -7,7 +7,7 @@ An [encoder](https://en.wikipedia.org/wiki/Rotary_encoder) is a rotary switch th
 An axis input  is a continuous signal that can be received from either an analogue [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) or digital sensor (like [Hall sensor](https://en.wikipedia.org/wiki/Hall_effect_sensor)).
 
 Here is the schematics of connection different inputs to arduino with MMjoy on board:
-![Connection examples](https://github.com/MMjoy/mmjoy_en/blob/master/img/full-37484-85623-pins_common.png?raw=true)
+![Connection examples](https://github.com/MMjoy/mmjoy_en/blob/master/img/Hardware%20connection/common_hardware_connections.png)
 
 ##Connecting axis
 Connection of axis is fairly straightforward: two pins of potentiometer/sensor are connected to power and ground, and center pin goes to Axis pin on the board (see [board pinouts](https://github.com/MMjoy/mmjoy_en/wiki/Controllers-(compatible-base-boards)))
