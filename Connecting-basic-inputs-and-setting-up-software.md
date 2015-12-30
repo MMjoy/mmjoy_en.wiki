@@ -23,20 +23,24 @@ The connection of button to your board is fairly simple. To avoid ghost button p
 ###Button matrix
 To increase the number of buttons that can be connected to MMjoy, you can use a [button matrix](http://pcbheaven.com/wikipages/How_Key_Matrices_Works/), as in MMjoy predecessors MJoy8 and MJoy16:
 
-![connection example](https://github.com/MMjoy/mmjoy_en/blob/master/img/full-37484-85093-pins_commonsamples.png?raw=true)
+![connection example](https://github.com/MMjoy/mmjoy_en/blob/master/img/Hardware%20connection/Button%20matrix%20fritzig.png)
 
 Each button in matrix has its own ROW:COLUMN address. Again, to avoid ghost button presses you have to use diodes (e.g. 1N4148) after each button. You have to place it so that the line on the diode is aligned closer to buttons row wire.
 
 MMJoy2 supports matrix of different sizes up to 10 by 10 buttons (e.g. 1 by 10 will work). Matrix size is chosen in JoySetup.exe configuration program.
 
-You can read more on button matrices here: 
+Here is an example of button matrix on prototype board:
+![button matrix photo](https://github.com/MMjoy/mmjoy_en/blob/master/img/Hardware%20connection/Button%20matrix%20photo.jpg)
+
 
 ###Shift registers
 [A shift register](https://learn.sparkfun.com/tutorials/shift-registers) is another way to connect a huge amount of buttons to limited inputs. It reads the inputs of the buttons connected to it and feeds this information into the Arduino in form of a byte array. For example, one 74HC165 shift register supports up to 8 buttons connected to a single pin on your base board. What is even cooler, shift registers can form a chain.
-![Shift register1](https://github.com/MMjoy/mmjoy_en/blob/master/img/pimgpsh_fullsize_distr.jpg)
-![Shift register 2](https://github.com/MMjoy/mmjoy_en/blob/master/img/IMG_1007.jpg)
+![Shift register project](https://github.com/MMjoy/mmjoy_en/blob/master/img/Hardware%20connection/Shift%20register%20project.jpg)
+You can find this and other designs in the MMjoy2/PCB folder in the archive or in the [repo](https://github.com/MMjoy/mmjoy_en/tree/master/PCB).
 Connection of a shift register to the board depends on its type. MMjoy2 software supports 74HC165 and 4021 shift registers.
 
+Here is an example of shift register 74HC165 soldered to the PCB:
+![Shift register1](https://github.com/MMjoy/mmjoy_en/blob/master/img/Hardware%20connection/Shift%20register%20photo.jpg)
 #MMjoy2 basic software setup
 To let the board know what kind of input to expect, you will have to setup the software and write your config to the board. In the following section I will describe the possible configuration options.
 
