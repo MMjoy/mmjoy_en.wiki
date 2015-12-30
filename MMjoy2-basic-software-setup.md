@@ -1,7 +1,8 @@
 Let the board know what kind of input to expect, you will have to setup the software and write your config to the board. In the following section I will describe the possible configuration options.
 
 ## Define input pins
-On the [compatible boards page](https://github.com/MMjoy/mmjoy_en/wiki/Controllers-(compatible-base-boards)) you can see that each pin has an address assigned to it in square brackets (D0, F0 etc). For each of you inputs you will have to set the appropriate pin.
+On the [compatible boards page](https://github.com/MMjoy/mmjoy_en/wiki/Controllers-(compatible-base-boards)) you can see that each pin has an address assigned to it in square brackets (D0, F0 etc). For each of you inputs that you have connected you will have to set the appropriate pin, so please memorize them.
+
 #Axis options
 tbd
 
