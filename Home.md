@@ -4,6 +4,7 @@ MMJoy is a DIY electronics project for creation or modification of game controll
 The project consists of a controller (main board with a microchip), a firmware (microprogramm for the chip) and a configurator program (to setup controller parameters)
 
 **The official English MMJoy forum is at https://virpil.com/en/forum/diy**
+
 **Community page is http://simhq.com/forum/ubbthreads.php/topics/3899105/89**
 
 ![mmjoy interface overview](https://github.com/MMjoy/mmjoy_en/blob/master/img/firmware/04%20-%200C0Sjya.png?raw=true)
